@@ -20,7 +20,7 @@ require("ide").setup({
         ["<F8>"] = function(project)
             if project:has_state("debug") then
                 project:debug({type = "stepover"})
-            elseif not project:is_busy() then
+            else
                 project:build()
             end
         end,
