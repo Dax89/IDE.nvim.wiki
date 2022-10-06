@@ -1,7 +1,3 @@
-<p align="center">
- <img src="https://user-images.githubusercontent.com/1503603/192603647-62424945-9930-4622-95a0-99f1b0bd9543.png"/>
-</p>
-
 IDE.nvim is an _UI-centric_ plugin where you can create, configure, build and debug your projects.
 This plugin provides API for create new project types and an internal graphic library for fast UI creation.
 
