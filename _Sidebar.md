@@ -11,8 +11,8 @@
 <h3>Documentation</h3>
 
 * Tutorial
-  * [Create new Project type](../Create-new-Project-type)
-  * [Create new Builder](../Create-new-Builder)
+  * [Create new Project type](Create-new-Project-type)
+  * [Create new Builder](Create-new-Builder)
 * API
   * Project
     * [Relations](Project-Relations)
