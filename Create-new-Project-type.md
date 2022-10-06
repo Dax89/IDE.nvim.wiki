@@ -1,8 +1,6 @@
 The `Project` class allows to detect or create a new project type, everything begins by checking its _filetype_.<br>
 Here is an example for a C++/CMake project type detection:
 
-_**NOTE:** See below for detailed class relations_
-
 ```lua
 -- This file must be called init.lua and placed inside ide/projects/[filetype]
 local Utils = require("ide.utils")
