@@ -11,7 +11,7 @@
 <h3>Documentation</h3>
 
 * Tutorial
-  * Create a new Project
+  * Create new Project type
 * API
   * Project
   * UI
