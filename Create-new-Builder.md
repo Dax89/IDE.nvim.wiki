@@ -22,7 +22,7 @@ function Node:create() -- This method is called when a project is created
   --
   -- Initialize the project with 'npm' by executing 
   -- the command in the source directory.
-  --
+
   -- execute() runs a subprocess synchronously
   self.project:execute("npm", {"init", "-y"}, {src = true})
 
