@@ -9,6 +9,7 @@
 * [Sample Config](../Sample-Configuration)
 
 <h1>Documentation</h1>
+
 * Tutorial
   * Create a new Project
 * API
