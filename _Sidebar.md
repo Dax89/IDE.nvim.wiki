@@ -5,8 +5,9 @@
   <i>IDE-Like</i> support for NeoVIM
 </h2>
 
-* [Home](../Home)
-* [Sample Config](../Sample-Configuration)
+* [Home](Home)
+* [Sample Config](Sample-Configuration)
+* [Supported Projects](Supported-Projects)
 
 <h3>Documentation</h3>
 
