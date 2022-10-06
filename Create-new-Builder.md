@@ -54,7 +54,7 @@ function Node:build() -- Install some dependencies when build is called
       onexit = function()                   -- When the process is completed...
         vim.notify("Build completed!")
       end
-   })
+    })
 end
 
 return Node
