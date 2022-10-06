@@ -4,3 +4,13 @@
 <h2>
   <i>IDE-Like</i> support for NeoVIM
 </h2>
+
+* [Home](../Home)
+* [Sample Config](../Sample-Configuration)
+
+Documentation
+* Tutorial
+  * Create a new Project
+* API
+  * Project
+  * UI
