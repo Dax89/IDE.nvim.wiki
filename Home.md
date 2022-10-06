@@ -22,7 +22,7 @@ use {
 - [DAP-UI](https://github.com/rcarriga/nvim-dap-ui): Provides an IDE-Like UI for DAP _(optional)_.
 
 # API Documentation
-- Projects
+- Project
 - UI
 
 # License
