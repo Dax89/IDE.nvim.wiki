@@ -7,7 +7,7 @@
 
 * [Home](Home)
 * [Sample Config](Sample-Configuration)
-* [Supported Projects](Supported-Projects)
+* [Supported Project Types](Supported-Projects)
 
 <h3>Documentation</h3>
 
