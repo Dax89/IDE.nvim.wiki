@@ -8,7 +8,7 @@
 * [Home](../Home)
 * [Sample Config](../Sample-Configuration)
 
-<h1>Documentation</h1>
+<h3>Documentation</h3>
 
 * Tutorial
   * Create a new Project
