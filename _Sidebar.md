@@ -8,6 +8,7 @@
 * [Home](Home)
 * [Sample Config](Sample-Configuration)
 * [Supported Project Types](Supported-Projects)
+* Project Templates
 * User Guide
 
 <h3>Documentation</h3>
