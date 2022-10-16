@@ -67,9 +67,8 @@ require("ide").setup({
             }
         },
 
-        dapui = {
-            enable = true
-        }
+        dapui = { enable = true },
+        git = { enable = true },
     }
 })
 
