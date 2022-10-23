@@ -18,10 +18,8 @@ end
 
 function Cpp.get_root_pattern() -- Here is where the magic begins, check is a "static" method
   return {
-    patterns = {
-      ["CMakeLists.txt"] = { builder = "cmake" }, -- Check if is a CMake project and create the Builder with id = "cmake"
-      ["Makefile"] = { builder = "make" },        -- Check if is a Make project and create the Builder with id = "make"
-    }
+    ["CMakeLists.txt"] = { builder = "cmake" }, -- Check if is a CMake project and create the Builder with id = "cmake"
+    ["Makefile"] = { builder = "make" },        -- Check if is a Make project and create the Builder with id = "make"
   }
 end
 
