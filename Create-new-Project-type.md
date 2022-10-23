@@ -26,4 +26,4 @@ end
 return Cpp
 ```
 
-See `Project` class alone is quite useless, read how to [Create a Builder](../Create-new-Builder)
+See `Project` class alone is quite useless, read how to [Create a Builder](Create-new-Builder)
