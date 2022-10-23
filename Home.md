@@ -22,8 +22,8 @@ use {
 - [DAP-UI](https://github.com/rcarriga/nvim-dap-ui): Provides an IDE-Like UI for DAP _(optional)_.
 
 # API Documentation
-- Project
-- UI
+- Project (WIP)
+- UI (WIP)
 
 # License
 IDE.nvim is released under MIT License
