@@ -16,19 +16,13 @@ function Cpp:create()
   -- This function is called when a new project is created
 end
 
-function Cpp.check(filepath, config) -- Here is where the magic begins, check is a "static" method
-  -- filepath: Path of the loaded file
-  -- config: IDE.nvim configuration, used internally
-  -- 
-  -- Cpp.guess_project() tries to find the root directory 
-  -- using git, "project.nvide" file or with provided patterns 
-  -- and returns the provided data
-  return Cpp.guess_project(filepath, "cpp", {
+function Cpp.get_root_pattern() -- Here is where the magic begins, check is a "static" method
+  return {
     patterns = {
       ["CMakeLists.txt"] = { builder = "cmake" }, -- Check if is a CMake project and create the Builder with id = "cmake"
       ["Makefile"] = { builder = "make" },        -- Check if is a Make project and create the Builder with id = "make"
     }
-  }, config);
+  }
 end
 
 return Cpp
